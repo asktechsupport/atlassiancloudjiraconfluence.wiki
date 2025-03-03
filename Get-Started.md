@@ -1,3 +1,12 @@
+## Evaluate Your Needs
+
+Before purchasing your enterprise tools, assess your organisational needs. Consider:
+
+Number of users
+Project complexity
+Required integrations
+Compliance and reporting needs
+
 ## Starter questions:
 Checking cost
 - Answer: Check Jira Plans @ https://www.atlassian.com/software/jira/pricing
