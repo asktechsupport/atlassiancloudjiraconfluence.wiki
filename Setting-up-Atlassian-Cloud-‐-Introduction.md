@@ -1,4 +1,4 @@
-# Setting up
+## Setting up
 
 ## Starter questions:
 Checking cost
