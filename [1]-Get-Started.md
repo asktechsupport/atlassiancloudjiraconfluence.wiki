@@ -7,7 +7,7 @@ Before purchasing your enterprise tools, assess your organisational needs. Consi
 * Required integrations
 * Compliance and reporting needs
 
-## Starter questions:
+## Starter questions
 Checking cost
 - Answer: Check Jira Plans @ https://www.atlassian.com/software/jira/pricing
 
