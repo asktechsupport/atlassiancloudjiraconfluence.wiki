@@ -2,10 +2,10 @@
 
 Before purchasing your enterprise tools, assess your organisational needs. Consider:
 
-Number of users
-Project complexity
-Required integrations
-Compliance and reporting needs
+* Number of users
+* Project complexity
+* Required integrations
+* Compliance and reporting needs
 
 ## Starter questions:
 Checking cost
