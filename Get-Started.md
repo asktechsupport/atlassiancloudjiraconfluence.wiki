@@ -1,5 +1,3 @@
-## Setting up
-
 ## Starter questions:
 Checking cost
 - Answer: Check Jira Plans @ https://www.atlassian.com/software/jira/pricing
