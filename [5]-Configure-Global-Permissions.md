@@ -15,3 +15,5 @@
     6. All Global Permissions Users (All Global Permissions)
         1. Description: All Global Permissions: Administer Jira, Browse users and groups, Share dashboards and filters, manage group filter subscriptions, make bulk changes, Atlas for Jira Cloud project connection issue glance, Create team-managed projects
 4. Define who can create projects, manage users, and access administrative functions by mapping the groups created in the earlier steps.
+
+![image](https://github.com/user-attachments/assets/f5a52be0-7722-4254-9d53-7ea8e6df311b)
