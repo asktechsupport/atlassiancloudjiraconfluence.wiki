@@ -21,3 +21,13 @@ Recommended access roles
 Log in to your Admin console.
 * Navigate to settings > User management.
 * Assign roles and permissions based on job functions.
+
+
+## Set Up Groups & User Accounts  
+
+1. Log in to your Atlassian account.
+2. Navigate to **Jira settings** > **User management**.
+3. Add users by entering their email addresses.
+4. Create Groups. Remember, Groups cannot be renamed later
+5. Apply product access for any new groups to Jira Software
+6. Assign roles and permissions based on job functions.
