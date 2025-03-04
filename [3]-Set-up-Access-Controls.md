@@ -31,3 +31,24 @@ Log in to your Admin console.
 4. Create Groups. Remember, Groups cannot be renamed later
 5. Apply product access for any new groups to Jira Software
 6. Assign roles and permissions based on job functions.
+
+**Planning the approach to permissions before you start is best practice.**
+
+> [!TIP]
+> 
+>  Start with these groups. Remember to apply product access for any new groups to Jira Software
+
+- project-admins
+- project-users
+- read-and-comment
+
+Or, you can categorise permissions into common confidentiality labels, such as
+- Public-Internal
+- Company-sensitive or Internal
+- Shared with third parties
+- Confidential permissions
+- NDA Permissions
+
+> [!WARNING]
+> 
+> Please Note: **Groups cannot be renamed**
